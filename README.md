@@ -46,6 +46,8 @@ Gherkin Beautifier VS Code Plugin is not affilated with cucumber-js project and 
 
 ## Change log
 
+* 2026.12.16
+TypeScript 7.0.2 compiles the extension. typescript-eslint 8.76.0 still uses TypeScript 6.0.3, because TypeScript 7 does not ship the compiler API.
 * 2026.9.15
 Update packages
 * 2026.1.13

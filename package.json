@@ -2,7 +2,7 @@
   "name": "gherkin-beautifier-vs-code-plugin",
   "displayName": "Gherkin Beautifier",
   "description": "Gherkin Beautifier is a multilingual VS Code Plugin for indentation of Gherkin/Cucumber .feature files",
-  "version": "2026.9.15",
+  "version": "2026.12.16",
   "publisher": "siarheikuchuk",
   "repository": {
     "type": "git",
@@ -143,16 +143,17 @@
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",
-    "compile": "tsc -p ./ --resolveJsonModule",
+    "compile": "node ./node_modules/@typescript/native/bin/tsc -p ./ --resolveJsonModule",
     "lint": "eslint .",
-    "watch": "tsc -watch -p ./ --resolveJsonModule"
+    "watch": "node ./node_modules/@typescript/native/bin/tsc -watch -p ./ --resolveJsonModule"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.0",
     "@types/vscode": "^1.137.0",
-    "@typescript-eslint/eslint-plugin": "^8.70.0",
-    "@typescript-eslint/parser": "^8.70.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "^10.10.0",
     "typescript": "^6.0.3"
   }
