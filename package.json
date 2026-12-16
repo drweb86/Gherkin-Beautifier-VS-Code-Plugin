@@ -154,7 +154,7 @@
     "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.76.0",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.10.0",
+    "eslint": "^10.17.0",
     "typescript": "^6.0.3"
   }
 }
