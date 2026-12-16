@@ -86,7 +86,7 @@ Running extension
 ```Press F5```
 
 Publishing
-1. npm i -g @vscode/vsce@latest (installs the `vsce` command; the legacy `vsce` package on npm is deprecated - do not confuse it with the typo `vcse`, which is an unrelated empty placeholder package)
+1. npm i -g @vscode/vsce@latest
 2. vsce package
 3. vsce publish --pat <token from PAT generation below> (avoids `vsce login`, whose masked-input prompt can hang when pasting a token in some Windows terminals)
 
